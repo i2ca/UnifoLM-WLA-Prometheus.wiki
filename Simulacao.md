@@ -2,7 +2,7 @@
 
 ## O "robô falso"
 
-O [`wla/sim_cafe_wla.py`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/lerobot-ext/wla/sim_cafe_wla.py) publica **as mesmas portas ZMQ do robô
+O [`wla/sim_cafe_wla.py`](../../lerobot-ext/wla/sim_cafe_wla.py) publica **as mesmas portas ZMQ do robô
 real** (câmeras 5555, ponte 6000–6007), com os mesmos limites da ponte v3. Assim, o `roda_wla_real.py` roda
 contra ele **sem nenhuma mudança**, com o modelo na PGX ou na Athena:
 
@@ -13,7 +13,7 @@ ssh -N -L 8601:localhost:8601 <usuario>@<maquina do servidor>
 python lerobot-ext/wla/roda_wla_real.py --robo 127.0.0.1 --servidor ws://127.0.0.1:8601 --pose maca --voz nenhuma
 ```
 
-A cena ([`unitree-g1-mujoco/assets/scene_cafe_wla.xml`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/unitree-g1-mujoco/assets/scene_cafe_wla.xml)) é
+A cena ([`unitree-g1-mujoco/assets/scene_cafe_wla.xml`](../../unitree-g1-mujoco/assets/scene_cafe_wla.xml)) é
 a do café, ajustada ao dataset:
 - **Mesa:** baixada para a altura do dataset (tampo 11 cm abaixo da pelvis), na cor de papelão.
 - **Objetos:** a **maçã** (7,6 cm e 150 g, dá para pegar), o **X preto**, a caneca e o coador.
@@ -26,7 +26,7 @@ de pose, a IK, os dedos e a segurança.
 
 ## Câmeras no XML (ZED + D435 nos suportes)
 
-Em [`g1_29dof_with_hand_wla.xml`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/unitree-g1-mujoco/assets/g1_29dof_with_hand_wla.xml), procure "EDITE AQUI":
+Em [`g1_29dof_with_hand_wla.xml`](../../unitree-g1-mujoco/assets/g1_29dof_with_hand_wla.xml), procure "EDITE AQUI":
 
 | Body | O quê |
 |---|---|

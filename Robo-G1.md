@@ -1,6 +1,6 @@
 # Robô G1 (placa Jetson)
 
-Tudo o que roda **no robô** fica em [`lerobot-ext/robo_g1/`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/lerobot-ext/robo_g1) e é copiado para
+Tudo o que roda **no robô** fica em [`lerobot-ext/robo_g1/`](../../lerobot-ext/robo_g1) e é copiado para
 `~/Script_Prometheus_int` pelo `instala_no_robo.sh`. Quem sobe tudo é o `init_prometheus-vla.sh`.
 
 ## O que o init sobe
@@ -68,7 +68,7 @@ PUNHO_DIR_INVERTIDO=true CABECA_REALSENSE=false
   As duas poses vão devagar e, no fim, **travam a ponte** segurando a pose. Para continuar, rearme.
 - **Fala:** um `POST /fala` faz o G1 falar. O executor usa isso para anunciar a tarefa.
 
-As poses ficam em [`wla/pose_partida_dex1.json`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/lerobot-ext/wla/pose_partida_dex1.json):
+As poses ficam em [`wla/pose_partida_dex1.json`](../../lerobot-ext/wla/pose_partida_dex1.json):
 `inicial`, `elevada`, `dataset` (Dex1 da Unitree), `maca` (início do nosso dataset da maçã) e `gravacao`.
 
 ## Calor da cintura

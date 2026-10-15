@@ -7,7 +7,7 @@ RUN=lora_prometheus_dex3_maca_medido bash lerobot-ext/wla/sobe_wla_servidor_dex3
 python lerobot-ext/wla/testa_servidor_dex3.py --imgs <pasta com cabeca/punho_esq/punho_dir.jpg>   # teste de fumaça
 ```
 
-O [`servidor_wla_dex3.py`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/lerobot-ext/wla/servidor_wla_dex3.py) é o servidor oficial da Unitree
+O [`servidor_wla_dex3.py`](../../lerobot-ext/wla/servidor_wla_dex3.py) é o servidor oficial da Unitree
 (websocket + msgpack), com o que o oficial não tem:
 - **Mãos Dex3:** `observation.state.*_fig6d` na entrada e `action.*_fig6d` na saída, sem garra Dex1.
 - **Carregador de LoRA** (`--lora_run`, `--lora_passo`): monta o modelo base, injeta o LoRA com a config do

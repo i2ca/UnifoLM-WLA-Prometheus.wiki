@@ -1,6 +1,6 @@
 # Conversão do dataset e fine-tuning LoRA (Athena)
 
-Arquivos em [`lerobot-ext/wla/treino/`](https://github.com/i2ca/UnifoLM-WLA-Prometheus/blob/main/lerobot-ext/wla/treino). O `instala_treino.sh` liga esses
+Arquivos em [`lerobot-ext/wla/treino/`](../../lerobot-ext/wla/treino). O `instala_treino.sh` liga esses
 arquivos (configs e scripts) dentro do clone do `unifolm-wla` por link simbólico.
 
 ## 1. Converter para o formato do WLA
