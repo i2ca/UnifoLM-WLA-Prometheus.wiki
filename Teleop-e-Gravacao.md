@@ -7,6 +7,13 @@ python init_lerobot_teleoparate_v2.py --config_path=config/teleop/teleop_vr_wla.
 python init_lerobot_record_v2.py --config_path=config/record/record_vr_wla_pegar_caneca.yaml  # gravar
 ```
 
+### Gravação v2 com pressão (03/11)
+
+A gravação agora guarda a **pressão da Dex3 inteira** (108 canais por mão; até 03/11 cortava em 33). Configs novos:
+`record_vr_teste_pressao.yaml` (teste de 1–2 episódios), `record_vr_cafe_caneca_no_coador_v2.yaml` e
+`record_vr_cafe_pegar_caneca_v2.yaml`, com o roteiro de variação no topo de cada um. Detalhes em
+[Pressão da Dex3 e gravação v2](Pressao-da-Dex3-e-gravacao-v2).
+
 ### Datasets da cena mista (02/10)
 
 Todos os objetos ficam na mesa em todos os episódios, para o modelo escolher a tarefa pela **frase**. Os configs

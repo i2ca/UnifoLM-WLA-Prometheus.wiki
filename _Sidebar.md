@@ -8,5 +8,8 @@
 - [Servidor e execução](Servidor-e-Execucao)
 - [Simulação](Simulacao)
 - [ER-1](ER-1)
+- [Lidar e mapa 3D](Lidar-e-mapa-3D)
+- [Pressão da Dex3 e gravação v2](Pressao-da-Dex3-e-gravacao-v2)
+- [Por que o v8 erra no coador](Por-que-o-v8-erra-no-coador)
 - [Lições aprendidas](Licoes-Aprendidas)
 - [Resultados](Resultados)

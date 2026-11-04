@@ -28,6 +28,11 @@ medida reproduz as demonstrações bem mais de perto.
 | 01/10 13:27 | idem, com força dos dedos limitada | **completou a tarefa** (maçã no X); tronco parado (o executor ainda segurava a cintura) |
 | 01/10 tarde | idem, com o tronco seguindo o yaw do modelo | **completou a tarefa**, com o tronco girando |
 
+### 03/11 — v8 12000 no café
+
+Pega a caneca e leva para perto do coador, com a cintura certa, mas **solta ~7 cm alto** e um pouco à direita, com
+a mão saindo da imagem da cabeça. Análise completa em [Por que o v8 erra no coador](Por-que-o-v8-erra-no-coador).
+
 ## ER-1 como juiz de conclusão
 
 Ver [ER-1](ER-1): uma forma de perguntar e o "apontar" acertaram nos dois casos testados.

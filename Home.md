@@ -12,8 +12,11 @@ O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô pega
 6. **[Servidor e execução](Servidor-e-Execucao)**: servidor Dex3 `:8601`, executor no robô real e camadas de segurança.
 7. **[Simulação](Simulacao)**: cena do café no MuJoCo, que finge ser o robô nas mesmas portas, e o ajuste das câmeras.
 8. **[ER-1](ER-1)**: perguntar à visão se a tarefa terminou, narração e tradução; como subir, a API e como treinar o LoRA dele na Athena.
-9. **[Lições aprendidas](Licoes-Aprendidas)**: os problemas reais, a causa e a correção. **Leia antes de gravar.**
-10. **[Resultados](Resultados)**: avaliações e testes no robô.
+9. **[Lidar e mapa 3D](Lidar-e-mapa-3D)**: o MID-360 da cabeça (pontos + IMU no init), o mapa nvblox na PGX, a calibração lidar+ZED e o modelo de colisão do corpo.
+10. **[Pressão da Dex3 e gravação v2](Pressao-da-Dex3-e-gravacao-v2)**: os 108 canais de pressão, o teste no painel e os yamls v2.
+11. **[Por que o v8 erra no coador](Por-que-o-v8-erra-no-coador)**: treino x robô, e o plano para corrigir.
+12. **[Lições aprendidas](Licoes-Aprendidas)**: os problemas reais, a causa e a correção. **Leia antes de gravar.**
+13. **[Resultados](Resultados)**: avaliações e testes no robô.
 
 ## Máquinas e portas
 
@@ -34,3 +37,7 @@ O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô pega
 | 8600 | PGX | servidor WLA original (Dex1, da Unitree) |
 | 8601 | PGX | **servidor WLA Dex3 (nosso fine-tuning)** |
 | 8096 / 8098 | PGX | ER-1 decisor (antigo) / ER-1 perguntas, narração e tradução (`sobe_er1_pergunta.sh`) |
+| 5558 / 5559 | G1 | lidar MID-360: pontos / IMU do lidar (200 Hz) (`lidar_servidor.py`, no init) |
+| 8092 | PGX | cabine do Prometheus (ER-1: conversa, memória, voz, mundo 3D) |
+| 8602 | PGX | atenção dos tokens ao vivo e profundidade (servidor WLA com `--atencao 1`) |
+| 8603 | PGX | mapa 3D (`mapa_nvblox.py`: `/mapa.json`, `/vivo.json`, `/limpa`) |
