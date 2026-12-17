@@ -46,6 +46,41 @@ O `ver_dataset.sh` já passa o URDF do G1 e contorna o erro de compilação do F
 
 ## Exemplos
 
+Os datasets são grandes demais para o git. Ficam na organização [LCAD-UFES](https://huggingface.co/LCAD-UFES) do
+Hugging Face (**privados**: entre na organização e rode `hf auth login`) e no `/data` da Athena. Cada tarefa tem o
+**bruto** (`prometheus-g1-dex3-<tarefa>`, como a teleoperação gravou) e o **convertido** (`...-wla`, o do treino); a
+lista completa está em [`DATASETS.md`](../../DATASETS.md). Exemplos:
+
+| Dataset (bruto) | Episódios | Frase |
+|---|---|---|
+| [prometheus-g1-dex3-apple-on-black-x](https://huggingface.co/datasets/LCAD-UFES/prometheus-g1-dex3-apple-on-black-x) | 50 (27 569 quadros) | Pick up the apple and place it on the black X. |
+| [prometheus-g1-dex3-cafe2-pick-white-mug](https://huggingface.co/datasets/LCAD-UFES/prometheus-g1-dex3-cafe2-pick-white-mug) | 50 (18 453 quadros) | Pick up the white mug. |
+| [prometheus-g1-dex3-cafe3-mug-under-dripper](https://huggingface.co/datasets/LCAD-UFES/prometheus-g1-dex3-cafe3-mug-under-dripper) | 25 (6 752 quadros) | Place the white mug under the coffee dripper. |
+
+Os antigos públicos em `Mrwlker/*` (setembro/outubro) continuam lá, mas a referência agora é a LCAD-UFES.
+
+Para baixar:
+
+```bash
+hf download LCAD-UFES/prometheus-g1-dex3-apple-on-black-x --repo-type dataset --local-dir lerobot-ext/meu_dataset/maca_x_preto_2026-09-30
+cd lerobot-ext/tracelr && bash ver_dataset.sh ../meu_dataset/copo_branco_2026-10-01
+```
+
+| Tecla | Faz |
+|---|---|
+| ← / → | troca de episódio |
+| Espaço | toca / pausa |
+| **C** | troca de câmera (abre na da **cabeça**; depois os punhos) |
+| **T** | trajetória 3D das duas mãos, com legenda |
+| **G** | grade com vários episódios |
+
+Para abrir direto em outra câmera, use `--camera wrist_right`.
+
+O `ver_dataset.sh` já passa o URDF do G1 e contorna o erro de compilação do FFmpeg
+(`'limits.h' file not found`) com `BINDGEN_EXTRA_CLANG_ARGS`.
+
+## Exemplos
+
 Os datasets são grandes demais para o git e ficam no Hugging Face Hub (público) e no `/data` da Athena:
 
 | Dataset | Episódios | Frase |

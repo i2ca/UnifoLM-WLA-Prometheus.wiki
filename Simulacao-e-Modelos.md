@@ -21,15 +21,15 @@ que usamos no G1.
 | Modelo | Repositório | Tamanho |
 |---|---|---|
 | WLA base da Unitree | [unitreerobotics/UnifoLM-WLA-1.0-Base](https://huggingface.co/unitreerobotics/UnifoLM-WLA-1.0-Base) | público |
-| **WLA v15@2500 (Prometheus, café)** | `Mrwlker/prometheus-wla-v15` | 12,7 GB, **privado** |
+| **WLA v15@2500 (Prometheus, café)** | [LCAD-UFES/prometheus-wla-v15](https://huggingface.co/LCAD-UFES/prometheus-wla-v15) | 12,7 GB, **privado** |
 | ER-1 base da Unitree | [unitreerobotics/UnifoLM-ER-1](https://huggingface.co/unitreerobotics/UnifoLM-ER-1) | público |
-| **ER-1 adaptador LoRA v3** | `Mrwlker/prometheus-er1-lora-v3` | 253 MB, **privado** |
+| **ER-1 adaptador LoRA v3** | [LCAD-UFES/prometheus-er1-lora-v3](https://huggingface.co/LCAD-UFES/prometheus-er1-lora-v3) | 253 MB, **privado** |
 
-Os dois do Prometheus são privados: peça ao Miguel um token de **leitura** e rode `huggingface-cli login` com ele.
+Os do Prometheus são **privados**, na organização [LCAD-UFES](https://huggingface.co/LCAD-UFES): crie uma conta no Hugging Face, peça ao Miguel para entrar na organização e rode `hf auth login` com um token de leitura seu. Os datasets também estão lá (`prometheus-g1-dex3-*`, bruto e `-wla`): lista em `DATASETS.md` do repositório.
 
 ## Requisitos
 
-- GPU NVIDIA com **≥ 24 GB** (o servidor usa ~13 GB; o ER-1, se ligado, mais ~18 GB). Na Athena (A100 80 GB) cabe tudo.
+- GPU NVIDIA com **≥ 24 GB** (o servidor usa ~13 GB; ligar o ER-1 pede mais). Na Athena (A100 80 GB) cabe tudo.
 - Linux, Python 3.10+, CUDA 12.x, ~40 GB de disco para os pesos.
 - Não precisa de `flash-attn`: sem ele o WLA usa SDPA (o v15 foi treinado assim na Athena).
 
@@ -48,7 +48,7 @@ git clone https://github.com/unitreerobotics/unifolm-wla ~/DEV/unifolm-wla && cd
    ```
 3. **Pesos:**
    ```bash
-   conda activate unifolm-wla && huggingface-cli login
+   conda activate unifolm-wla && hf auth login
    bash ~/DEV/UnifoLM-WLA-Prometheus/lerobot-ext/wla/sim_baixa_modelos.sh          # ER1=1 baixa também o ER-1
    ```
 

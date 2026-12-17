@@ -2,7 +2,7 @@
 
 ## Servidor Dex3 (`:8601`)
 
-**Modelo atual (dez/2026): v15@2500.** Pesos no Hugging Face (privado): `Mrwlker/prometheus-wla-v15`.
+**Modelo atual (dez/2026): v15@2500.** Pesos no Hugging Face (privado): `LCAD-UFES/prometheus-wla-v15`.
 
 ```bash
 RUN=prometheus_v15 UNNORM=Prometheus_Cafe2 RUIDO=0.3 \
