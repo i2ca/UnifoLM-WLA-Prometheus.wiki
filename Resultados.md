@@ -36,3 +36,16 @@ a mão saindo da imagem da cabeça. Análise completa em [Por que o v8 erra no c
 ## ER-1 como juiz de conclusão
 
 Ver [ER-1](ER-1): uma forma de perguntar e o "apontar" acertaram nos dois casos testados.
+
+## Dezembro — v14 e v15 (café na mesa de pano branco)
+
+| Modelo | Dados | Validação (erro mão dir.) |
+|---|---|---|
+| v14@6000 | v9 + v13 (cafe2, v9, v7, medido) | 1,82 cm (conjunto do v13); **3,57 cm no Cafe3** |
+| **v15@2500** | v14 + Cafe3 (pegar 25 eps, coador 25 eps), partindo do v14 | **2,41 cm no Cafe3** (−33 %), 2,41 cm no Cafe2 (sem esquecer) |
+
+Tato (pressão real × zerada, com a caneca na mão): o v15 muda o fim do movimento em 1,45 cm e os dedos em 0,21 ao tirar
+a pressão (v14: 0,88 cm / 0,16); sem contato a diferença é ~0. A pressão reduz o erro de 2,45 para 2,21 cm.
+
+No robô (03/12, v15@2500, ruído 0,3 + semente fixa + trava de fechar): **pega a caneca de primeira, sem ir e vir**; no
+coador ainda soltava em y −24 cm — causa: a frase "strainer" (lição 19), já corrigida.

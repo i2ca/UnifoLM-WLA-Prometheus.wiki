@@ -7,6 +7,7 @@
 - [Conversão e treino](Conversao-e-Treino)
 - [Servidor e execução](Servidor-e-Execucao)
 - [Simulação](Simulacao)
+- [Simulação do café + modelos](Simulacao-e-Modelos)
 - [ER-1](ER-1)
 - [Lidar e mapa 3D](Lidar-e-mapa-3D)
 - [Pressão da Dex3 e gravação v2](Pressao-da-Dex3-e-gravacao-v2)

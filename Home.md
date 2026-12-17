@@ -1,6 +1,6 @@
 # UnifoLM-WLA-Prometheus
 
-O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô pegando a maçã.
+O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô fazendo o café (modelo atual: **v15**).
 
 ## O caminho inteiro
 
@@ -11,6 +11,7 @@ O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô pega
 5. **[Conversão e treino](Conversao-e-Treino)**: formato do WLA, Dex3 como `fig6d`, **ação = mão medida**, LoRA na Athena.
 6. **[Servidor e execução](Servidor-e-Execucao)**: servidor Dex3 `:8601`, executor no robô real e camadas de segurança.
 7. **[Simulação](Simulacao)**: cena do café no MuJoCo, que finge ser o robô nas mesmas portas, e o ajuste das câmeras.
+   **[Simulação do café + modelos](Simulacao-e-Modelos)**: rodar o sim com o WLA v15 num PC ou na Athena, sem o robô (pesos no Hugging Face).
 8. **[ER-1](ER-1)**: perguntar à visão se a tarefa terminou, narração e tradução; como subir, a API e como treinar o LoRA dele na Athena.
 9. **[Lidar e mapa 3D](Lidar-e-mapa-3D)**: o MID-360 da cabeça (pontos + IMU no init), o mapa nvblox na PGX, a calibração lidar+ZED e o modelo de colisão do corpo.
 10. **[Pressão da Dex3 e gravação v2](Pressao-da-Dex3-e-gravacao-v2)**: os 108 canais de pressão, o teste no painel e os yamls v2.
@@ -41,3 +42,4 @@ O UnifoLM-WLA-1.0 da Unitree no **G1 + Dex3 do Prometheus**: do VR ao robô pega
 | 8092 | PGX | cabine do Prometheus (ER-1: conversa, memória, voz, mundo 3D) |
 | 8602 | PGX | atenção dos tokens ao vivo e profundidade (servidor WLA com `--atencao 1`) |
 | 8603 | PGX | mapa 3D (`mapa_nvblox.py`: `/mapa.json`, `/vivo.json`, `/limpa`) |
+| 8610 | PGX ou PC | simulador do café (vista web; `sim_cafe_v2.py --web 8610`) |

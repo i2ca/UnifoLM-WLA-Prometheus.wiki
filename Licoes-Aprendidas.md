@@ -46,3 +46,22 @@ Cada item é um problema real, de 28/09 a 01/10, com a causa e a correção.
 17. **FOV da câmera da cabeça:** o dataset viu ~90 a 100°. O recorte 4:3 da ZED dava 73°, um zoom de 1,5 vez.
     Por isso existe o enquadramento `largo`.
 18. **ER-1 concorda com a pergunta:** teste cada pergunta nos dois casos (ver [ER-1](ER-1)).
+
+## Dezembro (v14/v15 no café)
+
+19. **A frase da tarefa tem que ser a do dataset certo.** O botão "caneca → coador" mandava "coffee **strainer**", a
+    frase do dataset antigo `copo_no_coador` (mesa antiga, solta em y −24 cm). Os datasets novos usam "coffee
+    **dripper**" (solta em y −10 cm). O modelo obedecia à frase e soltava a caneca 14 cm antes do coador. Agora todas as
+    cabines mandam "Place the white mug under the coffee dripper."
+20. **Trecho vencido = mão parada.** O trecho dura 1,5 s (30 passos a 20 Hz); se a consulta leva ≥ 1,5 s, o executor
+    descarta todos os passos e a mão para. Em 03/12 o Whisper do microfone da cabine do ER-1 transcrevia ruído sem
+    parar (330 % de CPU) e a consulta foi de 0,8 para 1,5 s. Durante testes do WLA: `cabine_er1.py --ouvido 0`.
+21. **O modelo decide do zero a cada consulta.** Sem memória (o WLA só vê o instante atual), perto da caneca ele
+    alternava "fecha e sobe" / "abre e avança" a cada 0,8 s. Correções: `--semente-fixa 1234` e ruído 0,3 no servidor,
+    e a trava de fechar (`--segura-fechada 2`) no executor.
+22. **O fim de uma etapa é o começo da outra.** O "pegar" terminava com a caneca a 35 cm de altura e fora da imagem; as
+    demonstrações do "colocar" começam a 22 cm. O executor agora leva a caneca até a partida do colocar
+    (`--colocar-partida-cm 29 -33 22`) antes de passar ao modelo; nas gravações novas, levante só ~10 cm e mantenha o
+    objeto na imagem.
+23. **Varie o alvo nas gravações.** No `cafe3_02` o coador nunca saiu do lugar (±1 cm): o modelo decora a posição em vez
+    de olhar a imagem. Grave parte dos episódios com o alvo deslocado 5–10 cm.

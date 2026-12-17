@@ -2,6 +2,23 @@
 
 ## Servidor Dex3 (`:8601`)
 
+**Modelo atual (dez/2026): v15@2500.** Pesos no Hugging Face (privado): `Mrwlker/prometheus-wla-v15`.
+
+```bash
+RUN=prometheus_v15 UNNORM=Prometheus_Cafe2 RUIDO=0.3 \
+  SERVIDOR_EXTRA="--tato-sens-s 0 --atencao 1 --semente-fixa 1234" bash lerobot-ext/wla/sobe_wla_servidor_dex3.sh 2500
+```
+
+- `RUIDO=0.3` e `--semente-fixa 1234`: o mesmo ruído em toda consulta; quadros parecidos dão o mesmo plano (sem isso o
+  v15 alternava fechar/abrir perto da caneca).
+- No robô, sempre pelo `sobe_cabine_wla.sh` (`TERMINOU=1 FALA=0 bash lerobot-ext/wla/sobe_cabine_wla.sh`), que já
+  liga o executor com os padrões certos (dedos medidos, pose de gravação).
+- Executor (padrões novos): `--segura-fechada 2` (no pegar, a mão fica fechada 2 s e o braço espera se o modelo
+  mandar abrir) e `--colocar-partida-cm 29 -33 22` (antes do colocar, leva a caneca até onde as demonstrações começam;
+  `--colocar-z-max 999` desliga).
+- Frases do café: "Pick up the white mug." / "Place the white mug under the coffee **dripper**." (não "strainer").
+
+
 ```bash
 RUN=lora_prometheus_dex3_maca_medido bash lerobot-ext/wla/sobe_wla_servidor_dex3.sh      # ~80 s para carregar
 python lerobot-ext/wla/testa_servidor_dex3.py --imgs <pasta com cabeca/punho_esq/punho_dir.jpg>   # teste de fumaça

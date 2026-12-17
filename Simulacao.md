@@ -1,5 +1,8 @@
 # Simulação (MuJoCo, cena do café)
 
+> **Cena v2 (25/11, a atual):** G1 + Dex3 da NVIDIA, mesa branca, D435 na cabeça. Para instalar e rodar com o
+> WLA v15, veja **[Simulação do café + modelos](Simulacao-e-Modelos)**. Esta página descreve a cena v1 (abaixo).
+
 ## O "robô falso"
 
 O [`wla/sim_cafe_wla.py`](../../lerobot-ext/wla/sim_cafe_wla.py) publica **as mesmas portas ZMQ do robô
