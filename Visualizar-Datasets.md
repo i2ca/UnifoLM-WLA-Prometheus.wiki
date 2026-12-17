@@ -47,7 +47,7 @@ O `ver_dataset.sh` já passa o URDF do G1 e contorna o erro de compilação do F
 ## Exemplos
 
 Os datasets são grandes demais para o git. Ficam na organização [LCAD-UFES](https://huggingface.co/LCAD-UFES) do
-Hugging Face (**privados**: entre na organização e rode `hf auth login`) e no `/data` da Athena. Cada tarefa tem o
+Hugging Face (**públicos**, CC BY 4.0) e no `/data` da Athena. Cada tarefa tem o
 **bruto** (`prometheus-g1-dex3-<tarefa>`, como a teleoperação gravou) e o **convertido** (`...-wla`, o do treino); a
 lista completa está em [`DATASETS.md`](../../DATASETS.md). Exemplos:
 

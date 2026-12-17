@@ -25,7 +25,7 @@ que usamos no G1.
 | ER-1 base da Unitree | [unitreerobotics/UnifoLM-ER-1](https://huggingface.co/unitreerobotics/UnifoLM-ER-1) | público |
 | **ER-1 adaptador LoRA v3** | [LCAD-UFES/prometheus-er1-lora-v3](https://huggingface.co/LCAD-UFES/prometheus-er1-lora-v3) | 253 MB, **privado** |
 
-Os do Prometheus são **privados**, na organização [LCAD-UFES](https://huggingface.co/LCAD-UFES): crie uma conta no Hugging Face, peça ao Miguel para entrar na organização e rode `hf auth login` com um token de leitura seu. Os datasets também estão lá (`prometheus-g1-dex3-*`, bruto e `-wla`): lista em `DATASETS.md` do repositório.
+Os do Prometheus são **privados**, na organização [LCAD-UFES](https://huggingface.co/LCAD-UFES): crie uma conta no Hugging Face, peça ao Miguel para entrar na organização e rode `hf auth login` com um token de leitura seu. Os datasets também estão lá, **públicos** (`prometheus-g1-dex3-*`, bruto e `-wla`): lista em `DATASETS.md` do repositório.
 
 ## Requisitos
 
